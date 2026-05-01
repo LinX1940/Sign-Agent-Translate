@@ -1,0 +1,35 @@
+# PC端无声手语翻译与交互系统 - 依赖列表
+
+# ==================== 核心依赖 ====================
+# GUI框架（Windows自带）
+# tkinter
+
+# ==================== 语音识别依赖 ====================
+# OpenAI Whisper - 离线语音识别（支持中文）
+openai-whisper>=20231117
+
+# PyAudio - 麦克风录音
+pyaudio>=0.2.14
+
+# Vosk - 实时语音识别
+vosk>=0.3.45
+
+# ==================== 手语识别依赖 ====================
+# PyTorch - 深度学习框架
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Transformers - 用于MBart模型
+transformers>=4.30.0
+
+# OpenCV - 摄像头读取和图像处理
+opencv-python>=4.8.0
+
+# Pillow - 图像处理
+Pillow>=9.5.0
+
+# NumPy - 数据处理
+numpy>=1.24.0
+
+# einops - 张量操作
+einops>=0.6.0
